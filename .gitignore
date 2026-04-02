@@ -1,0 +1,38 @@
+# ── Large data files (too big for GitHub) ──────────────────────────────────
+data/raw/*.tif
+data/raw/*.TIF
+data/processed/*.csv
+data/processed/*.npy
+
+# ── Trained models (can be regenerated) ────────────────────────────────────
+models/*.pkl
+models/*.npy
+
+# ── Python cache ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# ── Jupyter checkpoints ─────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+
+# ── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log

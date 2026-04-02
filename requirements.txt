@@ -1,0 +1,33 @@
+# ============================================================
+# CropLand Change Detection — Requirements
+# ============================================================
+
+# Core
+numpy
+pandas
+scipy
+
+# Geospatial / Raster I/O
+rasterio
+
+# Machine Learning — Base Learners
+scikit-learn
+xgboost
+lightgbm
+
+# Machine Learning — Utilities
+imbalanced-learn
+joblib
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Utilities
+tqdm
+loguru
+
+# Notebooks
+jupyterlab
+ipywidgets
