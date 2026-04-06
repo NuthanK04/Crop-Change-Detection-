@@ -1,2 +1,2 @@
-label_strategy,train_split,RMSE,R2,AUC,Accuracy,F1_Macro,F1_Binary,Test_Samples,block_cv_acc_mean,block_cv_acc_std,block_cv_f1_mean,block_cv_f1_std,block_cv_auc_mean,block_cv_auc_std
-mean+1.5sigma_abs_change,spatial_block_columns,0.29610323795769217,0.14359899537311527,0.8457669443040622,0.8758615458521909,0.7126606563875053,0.4961103470925101,197755,0.8654,0.0637,0.746,0.0728,0.9491,0.0413
+RMSE,R2,AUC,Accuracy,F1_Macro,F1_Binary,Test_Samples,block_cv_acc_mean,block_cv_acc_std,block_cv_f1_mean,block_cv_f1_std,block_cv_auc_mean,block_cv_auc_std
+0.23907655973924147,0.6945285347440207,0.9693947777760668,0.9233866666666667,0.897743369402215,0.8465359756423267,75000,0.9077,0.0182,0.8726,0.0368,0.968,0.0141
